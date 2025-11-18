@@ -1,0 +1,884 @@
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.runtime.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.endpoints.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.exe
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.deps.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.runtimeconfig.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfoInputs.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfo.cs
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.CoreCompileInputs.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cs
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\bundle\MeuPrimeiroMvc.styles.css
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\projectbundle\MeuPrimeiroMvc.bundle.scp.css
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qhref25mz7-b9sayid5wm.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\y86cmc2gel-61n19gt1b8.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\q2llpmm1z2-xtxxf3hu2r.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\uln3ie1uij-bqjiyaj88i.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\l8p63wva5d-c2jlpeoesf.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fe13v9tx2r-erw9l3u2r3.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\buuhv11xzc-aexeepp0ev.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\u0k7ok3dml-d7shbmvgxk.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hd6dks98xu-ausgxo2sd3.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jt46tr339y-k8d9w2qqmf.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\n7sg8uuzhm-cosvhxvwiu.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\7aksmkum2r-ub07r2b239.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qwqt0jk6sy-fvhpjtyr6v.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5t0ofth5az-b7pk76d08c.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hnomei5ui4-fsbi9cje9m.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\apat0qtdqn-rzd6atqjts.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\gtfbl9kn9k-ee0r1s7dh0.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\9s8c7pfs57-dxx9fxp4il.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d6gwn20b9k-jd9uben2k1.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t0m9ml5yqw-khv3u5hwcm.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\yi853fj0pd-r4e9w2rdcm.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\h6cvcc7prb-lcd1t2u6c8.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\mtnbpk3wdd-c2oey78nd0.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2s3288htzu-tdbxkamptv.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ymhogq6xtr-j5mq2jizvt.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kvn3b2l12h-06098lyss8.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\g8v4o0rf8o-nvvlpmu67g.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ticem1wmct-s35ty4nyc5.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\3k27zifpne-pj5nd1wqec.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vwtukaeaxp-46ein0sx1k.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\w0lj4ow8pp-v0zj4ognzu.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\511m081got-37tfw0ft22.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\im8xv6lyqd-hrwsygsryq.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t9pwomb0jn-pk9g2wxc8p.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\sv8ajcsqng-ft3s53vfgj.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fvhlcrtgk7-6cfz1n2cew.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d384gyr79i-6pdc2jztkx.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\92sh1b0iyl-493y06b0oq.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\crd75ms6hy-iovd86k7lj.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\c3yteplfmv-vr1egmr9el.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\4i6giaqrkl-kbrnm935zg.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f92re8ic3v-jj8uyg4cgr.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f0vdmnkzsl-y7v9cxd14o.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\17fnbzlxrz-notf2xhcfb.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5unah7fjzj-h1s4sie4z3.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\taocvsc3c8-63fj8s7r0e.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\dvmu8ue47k-0j3bgjxly4.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fqu3jb74d5-47otxtyo56.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\piblwmsltn-4v8eqarkd7.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\pti1puf2vx-356vix0kms.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\e565bv77p0-83jwlth58m.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ljyvh1b6qg-mrlpezrjn3.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jtu5ab03bk-lzl9nlhx6b.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\37wlue6qk3-ag7o75518u.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\x6osnevu6w-x0q3zqp4vz.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qr56v7bp8i-0i3buxo5is.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tst1hglp8c-o1o13a6vjx.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\trk534xfdq-ttgo8qnofa.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tonezigfl7-2z0ns9nrw6.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kpwudmzfpn-muycvpuwrr.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2kkjf7wsgq-87fc7y1x7t.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2248fbshxu-mlv21k5csn.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\savxxab5ie-3cstsr7f1f.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vh6ekdjdr9-3cstsr7f1f.gz
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.build.MeuPrimeiroMvc.props
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MeuPrimeiroMvc.props
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MeuPrimeiroMvc.props
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\refint\MeuPrimeiroMvc.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.genruntimeconfig.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\ref\MeuPrimeiroMvc.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.sourcelink.json
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Humanizer.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.AssemblyReference.cache
+C:\Users\beatryz.bllabbe\OneDrive - SENAC - SP\Área de Trabalho\backend\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrime.9C2B7C9C.Up2Date
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.Development.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.endpoints.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.runtime.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.exe
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.deps.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.runtimeconfig.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.pdb
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Core.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Identity.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Humanizer.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\Mono.TextTemplating.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.ClientModel.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.CodeDom.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Convention.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Hosting.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Runtime.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.TypedParts.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Drawing.Common.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Memory.Data.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Runtime.Caching.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Permissions.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\System.Windows.Extensions.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.AssemblyReference.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.GeneratedMSBuildEditorConfig.editorconfig
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfoInputs.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfo.cs
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.CoreCompileInputs.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.MvcApplicationPartsAssemblyInfo.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cs
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.sourcelink.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\bundle\MeuPrimeiroMvc.styles.css
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\projectbundle\MeuPrimeiroMvc.bundle.scp.css
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qhref25mz7-b9sayid5wm.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\y86cmc2gel-61n19gt1b8.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\q2llpmm1z2-xtxxf3hu2r.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\uln3ie1uij-bqjiyaj88i.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\l8p63wva5d-c2jlpeoesf.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fe13v9tx2r-erw9l3u2r3.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\buuhv11xzc-aexeepp0ev.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\u0k7ok3dml-d7shbmvgxk.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hd6dks98xu-ausgxo2sd3.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jt46tr339y-k8d9w2qqmf.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\n7sg8uuzhm-cosvhxvwiu.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\7aksmkum2r-ub07r2b239.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qwqt0jk6sy-fvhpjtyr6v.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5t0ofth5az-b7pk76d08c.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hnomei5ui4-fsbi9cje9m.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\apat0qtdqn-rzd6atqjts.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\gtfbl9kn9k-ee0r1s7dh0.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\9s8c7pfs57-dxx9fxp4il.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d6gwn20b9k-jd9uben2k1.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t0m9ml5yqw-khv3u5hwcm.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\yi853fj0pd-r4e9w2rdcm.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\h6cvcc7prb-lcd1t2u6c8.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\mtnbpk3wdd-c2oey78nd0.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2s3288htzu-tdbxkamptv.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ymhogq6xtr-j5mq2jizvt.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kvn3b2l12h-06098lyss8.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\g8v4o0rf8o-nvvlpmu67g.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ticem1wmct-s35ty4nyc5.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\3k27zifpne-pj5nd1wqec.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vwtukaeaxp-46ein0sx1k.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\w0lj4ow8pp-v0zj4ognzu.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\511m081got-37tfw0ft22.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\im8xv6lyqd-hrwsygsryq.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t9pwomb0jn-pk9g2wxc8p.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\sv8ajcsqng-ft3s53vfgj.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fvhlcrtgk7-6cfz1n2cew.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d384gyr79i-6pdc2jztkx.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\92sh1b0iyl-493y06b0oq.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\crd75ms6hy-iovd86k7lj.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\c3yteplfmv-vr1egmr9el.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\4i6giaqrkl-kbrnm935zg.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f92re8ic3v-jj8uyg4cgr.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f0vdmnkzsl-y7v9cxd14o.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\17fnbzlxrz-notf2xhcfb.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5unah7fjzj-h1s4sie4z3.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\taocvsc3c8-63fj8s7r0e.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\dvmu8ue47k-0j3bgjxly4.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fqu3jb74d5-47otxtyo56.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\piblwmsltn-4v8eqarkd7.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\pti1puf2vx-356vix0kms.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\e565bv77p0-83jwlth58m.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ljyvh1b6qg-mrlpezrjn3.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jtu5ab03bk-lzl9nlhx6b.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\37wlue6qk3-ag7o75518u.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\x6osnevu6w-x0q3zqp4vz.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qr56v7bp8i-0i3buxo5is.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tst1hglp8c-o1o13a6vjx.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\trk534xfdq-ttgo8qnofa.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tonezigfl7-2z0ns9nrw6.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kpwudmzfpn-muycvpuwrr.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2kkjf7wsgq-87fc7y1x7t.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2248fbshxu-mlv21k5csn.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\savxxab5ie-3cstsr7f1f.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vh6ekdjdr9-3cstsr7f1f.gz
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.development.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssets.props
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.build.MeuPrimeiroMvc.props
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MeuPrimeiroMvc.props
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MeuPrimeiroMvc.props
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.pack.json
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrime.9C2B7C9C.Up2Date
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\refint\MeuPrimeiroMvc.dll
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.pdb
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.genruntimeconfig.cache
+T:\Publica\Bya Bya\MeuPrimeiroMvc\obj\Debug\net9.0\ref\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.AssemblyReference.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfoInputs.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfo.cs
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.CoreCompileInputs.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cs
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.sourcelink.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\refint\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.endpoints.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.runtime.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.exe
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.deps.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.runtimeconfig.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Humanizer.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\bundle\MeuPrimeiroMvc.styles.css
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\projectbundle\MeuPrimeiroMvc.bundle.scp.css
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qhref25mz7-b9sayid5wm.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\y86cmc2gel-61n19gt1b8.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\q2llpmm1z2-xtxxf3hu2r.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\uln3ie1uij-bqjiyaj88i.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\l8p63wva5d-c2jlpeoesf.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fe13v9tx2r-erw9l3u2r3.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\buuhv11xzc-aexeepp0ev.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\u0k7ok3dml-d7shbmvgxk.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hd6dks98xu-ausgxo2sd3.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jt46tr339y-k8d9w2qqmf.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\n7sg8uuzhm-cosvhxvwiu.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\7aksmkum2r-ub07r2b239.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qwqt0jk6sy-fvhpjtyr6v.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5t0ofth5az-b7pk76d08c.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hnomei5ui4-fsbi9cje9m.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\apat0qtdqn-rzd6atqjts.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\gtfbl9kn9k-ee0r1s7dh0.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\9s8c7pfs57-dxx9fxp4il.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d6gwn20b9k-jd9uben2k1.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t0m9ml5yqw-khv3u5hwcm.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\yi853fj0pd-r4e9w2rdcm.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\h6cvcc7prb-lcd1t2u6c8.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\mtnbpk3wdd-c2oey78nd0.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2s3288htzu-tdbxkamptv.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ymhogq6xtr-j5mq2jizvt.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kvn3b2l12h-06098lyss8.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\g8v4o0rf8o-nvvlpmu67g.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ticem1wmct-s35ty4nyc5.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\3k27zifpne-pj5nd1wqec.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vwtukaeaxp-46ein0sx1k.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\w0lj4ow8pp-v0zj4ognzu.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\511m081got-37tfw0ft22.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\im8xv6lyqd-hrwsygsryq.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t9pwomb0jn-pk9g2wxc8p.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\sv8ajcsqng-ft3s53vfgj.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fvhlcrtgk7-6cfz1n2cew.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d384gyr79i-6pdc2jztkx.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\92sh1b0iyl-493y06b0oq.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\crd75ms6hy-iovd86k7lj.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\c3yteplfmv-vr1egmr9el.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\4i6giaqrkl-kbrnm935zg.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f92re8ic3v-jj8uyg4cgr.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f0vdmnkzsl-y7v9cxd14o.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\17fnbzlxrz-notf2xhcfb.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5unah7fjzj-h1s4sie4z3.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\taocvsc3c8-63fj8s7r0e.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\dvmu8ue47k-0j3bgjxly4.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fqu3jb74d5-47otxtyo56.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\piblwmsltn-4v8eqarkd7.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\pti1puf2vx-356vix0kms.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\e565bv77p0-83jwlth58m.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ljyvh1b6qg-mrlpezrjn3.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jtu5ab03bk-lzl9nlhx6b.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\37wlue6qk3-ag7o75518u.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\x6osnevu6w-x0q3zqp4vz.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qr56v7bp8i-0i3buxo5is.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tst1hglp8c-o1o13a6vjx.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\trk534xfdq-ttgo8qnofa.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tonezigfl7-2z0ns9nrw6.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kpwudmzfpn-muycvpuwrr.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2kkjf7wsgq-87fc7y1x7t.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2248fbshxu-mlv21k5csn.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\savxxab5ie-3cstsr7f1f.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vh6ekdjdr9-3cstsr7f1f.gz
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.build.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrime.9C2B7C9C.Up2Date
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.genruntimeconfig.cache
+C:\Users\willian.fsantos11\OneDrive - SENAC - SP\Área de Trabalho\BackEnd\MeuPrimeiroMvc\obj\Debug\net9.0\ref\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\appsettings.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.endpoints.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.staticwebassets.runtime.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.exe
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.deps.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.runtimeconfig.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Humanizer.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.AssemblyReference.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfoInputs.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.AssemblyInfo.cs
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.csproj.CoreCompileInputs.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.RazorAssemblyInfo.cs
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.sourcelink.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\bundle\MeuPrimeiroMvc.styles.css
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\scopedcss\projectbundle\MeuPrimeiroMvc.bundle.scp.css
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qhref25mz7-b9sayid5wm.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\y86cmc2gel-61n19gt1b8.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\q2llpmm1z2-xtxxf3hu2r.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\uln3ie1uij-bqjiyaj88i.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\l8p63wva5d-c2jlpeoesf.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fe13v9tx2r-erw9l3u2r3.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\buuhv11xzc-aexeepp0ev.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\u0k7ok3dml-d7shbmvgxk.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hd6dks98xu-ausgxo2sd3.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jt46tr339y-k8d9w2qqmf.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\n7sg8uuzhm-cosvhxvwiu.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\7aksmkum2r-ub07r2b239.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qwqt0jk6sy-fvhpjtyr6v.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5t0ofth5az-b7pk76d08c.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\hnomei5ui4-fsbi9cje9m.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\apat0qtdqn-rzd6atqjts.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\gtfbl9kn9k-ee0r1s7dh0.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\9s8c7pfs57-dxx9fxp4il.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d6gwn20b9k-jd9uben2k1.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t0m9ml5yqw-khv3u5hwcm.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\yi853fj0pd-r4e9w2rdcm.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\h6cvcc7prb-lcd1t2u6c8.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\mtnbpk3wdd-c2oey78nd0.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2s3288htzu-tdbxkamptv.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ymhogq6xtr-j5mq2jizvt.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kvn3b2l12h-06098lyss8.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\g8v4o0rf8o-nvvlpmu67g.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ticem1wmct-s35ty4nyc5.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\3k27zifpne-pj5nd1wqec.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vwtukaeaxp-46ein0sx1k.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\w0lj4ow8pp-v0zj4ognzu.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\511m081got-37tfw0ft22.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\im8xv6lyqd-hrwsygsryq.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\t9pwomb0jn-pk9g2wxc8p.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\sv8ajcsqng-ft3s53vfgj.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fvhlcrtgk7-6cfz1n2cew.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\d384gyr79i-6pdc2jztkx.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\92sh1b0iyl-493y06b0oq.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\crd75ms6hy-iovd86k7lj.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\c3yteplfmv-vr1egmr9el.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\4i6giaqrkl-kbrnm935zg.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f92re8ic3v-jj8uyg4cgr.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\f0vdmnkzsl-y7v9cxd14o.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\17fnbzlxrz-notf2xhcfb.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\5unah7fjzj-h1s4sie4z3.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\taocvsc3c8-63fj8s7r0e.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\dvmu8ue47k-0j3bgjxly4.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\fqu3jb74d5-47otxtyo56.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\piblwmsltn-4v8eqarkd7.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\pti1puf2vx-356vix0kms.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\e565bv77p0-83jwlth58m.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\ljyvh1b6qg-mrlpezrjn3.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\jtu5ab03bk-lzl9nlhx6b.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\37wlue6qk3-ag7o75518u.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\x6osnevu6w-x0q3zqp4vz.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\qr56v7bp8i-0i3buxo5is.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tst1hglp8c-o1o13a6vjx.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\trk534xfdq-ttgo8qnofa.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\tonezigfl7-2z0ns9nrw6.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\kpwudmzfpn-muycvpuwrr.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2kkjf7wsgq-87fc7y1x7t.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\2248fbshxu-mlv21k5csn.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\savxxab5ie-3cstsr7f1f.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\compressed\vh6ekdjdr9-3cstsr7f1f.gz
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.MeuPrimeiroMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.build.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MeuPrimeiroMvc.props
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrime.9C2B7C9C.Up2Date
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\refint\MeuPrimeiroMvc.dll
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.pdb
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\MeuPrimeiroMvc.genruntimeconfig.cache
+C:\Users\willian.fsantos11\Documents\MeuPrimeiroMvc\obj\Debug\net9.0\ref\MeuPrimeiroMvc.dll

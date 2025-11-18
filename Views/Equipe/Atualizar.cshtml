@@ -1,0 +1,20 @@
+@page
+
+<div>
+    <h1>Tela de Atualizar a Equipe</h1>
+    @*Formulário de cadastro de equipe*@
+    <form method="PUT" asp-action="AtualizarEquipe" asp-controller="Equipe">
+        <input type="hidden" name="id" value="@ViewBag.Equipe.Id">
+
+        <div class="form-control">
+            <label for="nome">Nome da equipe</label>
+            <input type="text" name="Nome" value="@ViewBag.Equipe.Nome">
+        </div>
+        <div class="form-control">
+            <label for="imagem">Imagem da equipe</label>
+            <input type="text" name="Imagem" value="@ViewBag.Equipe.Nome">
+        </div>
+        <button class="btn btn-danger" type="submit">Atualizar</button>
+    </form>
+    
+</div>
